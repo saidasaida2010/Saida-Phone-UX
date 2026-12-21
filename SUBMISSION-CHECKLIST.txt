@@ -1,0 +1,14 @@
+SAIDA — E17 TOPSHIRISH CHECKLIST
+[ ] index.html brauzerda ochiladi.
+[ ] Sayt telefonda va kompyuterda moslashadi.
+[ ] 90 123 45 67 to‘g‘ri format sifatida qabul qilinadi.
+[ ] +998 90 123 45 67 to‘g‘ri format sifatida qabul qilinadi.
+[ ] 90-123-45-67 to‘g‘ri format sifatida qabul qilinadi.
+[ ] 12345 uchun tushunarli xato xabari chiqadi.
+[ ] Xato xabari role="alert" elementida ko‘rsatiladi.
+[ ] Muvaffaqiyat xabari va tugma holati yangilanadi.
+[ ] GitHub repository Public qilinadi.
+[ ] GitHub Pages demo havolasi tekshiriladi.
+[ ] Word va PowerPoint fayllari ochib ko‘riladi.
+
+Eslatma: demo telefon raqam egasini tasdiqlamaydi, SMS yubormaydi.
