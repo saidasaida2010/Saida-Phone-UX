@@ -1,0 +1,21 @@
+E17 — TELEFON RAQAM FORMASI: XATONING OLDINI OLISH VA FEEDBACK
+Mavzu: Foydalanuvchiga yo‘naltirilgan dizayn (User-Centered Design).
+
+Vazifa:
+Telefon raqam kiritish formasini yaratish. Qiymatni normallashtirish, noto‘g‘ri qiymat uchun null qaytarish, foydalanuvchiga tushunarli xato xabarini ko‘rsatish va muvaffaqiyat holatini bildirish.
+
+Yechim:
+Saida — Phone UX nomli responsive web-sahifa yaratildi. Unda telefon raqam formasi, formatni tekshirish, xato va muvaffaqiyat feedback'i, namunaviy raqamlar bilan tezkor sinov hamda UX qoidalari mavjud.
+
+Asosiy funksiya:
+normalizePhone(value) qiymatni satrga aylantiradi, raqam bo‘lmagan belgilarni olib tashlaydi, boshidagi 998 xalqaro kodini ajratadi va 9 ta raqam qolganini tekshiradi. Talab bajarilmasa null qaytaradi.
+
+Feedback:
+Noto‘g‘ri qiymatda xato xabari role="alert" orqali e’lon qilinadi. To‘g‘ri formatda muvaffaqiyat xabari chiqadi va tugma qisqa muddatga “Tekshirildi” holatiga o‘tadi.
+
+Reja:
+1-bosqich — foydalanuvchi ehtiyojini aniqlash va forma prototipini yaratish (1 hafta).
+2-bosqich — validatsiya, feedback va mobil ko‘rinishni sinash hamda yaxshilash (1 hafta).
+
+Cheklov:
+Bu front-end demo telefon raqam egasini yoki raqamning mavjudligini tasdiqlamaydi. Ma’lumot serverga yuborilmaydi.
